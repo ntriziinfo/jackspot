@@ -29,7 +29,15 @@ GOOGLE_SHEETS_WEBHOOK_URL="https://script.google.com/macros/s/xxxx/exec"
 
 `GOOGLE_SHEETS_WEBHOOK_URL` は未設定でも動きます。その場合、終了履歴はSupabaseの `session_results` に保存されます。
 
-## Vercelで開くページ
+## 本番で開くページ
+
+- お客様の台選び: `https://lasvegas-control.vercel.app/machines.html`
+- 旧URLの `https://jackspot.vercel.app/machines.html` も同じ台選びページに転送します。
+- スロット本体: `https://jackspot.vercel.app/jackspot.html`
+
+台一覧・着席・清算はロスベガスのVERTEX環境で運用します。JACsPOT本体のVercelプロジェクトに店舗DBを接続する必要はありません。
+
+## 単独で運用する場合のページ
 
 - 管理画面: `https://あなたのドメイン/admin.html`
 - お客様入口: `https://あなたのドメイン/play.html?machine=1`

@@ -2,6 +2,11 @@
   "version": 2,
   "redirects": [
     {
+      "source": "/machines.html",
+      "destination": "https://lasvegas-control.vercel.app/machines.html",
+      "permanent": false
+    },
+    {
       "source": "/jackspot/",
       "destination": "/jackspot",
       "permanent": false
